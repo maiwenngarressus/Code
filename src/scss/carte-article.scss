@@ -1,0 +1,55 @@
+.card {
+  background-color: #cbdddd;
+  display: flex;
+  flex-direction: row;
+  padding: 36px 38px;
+  gap: 42px;
+  max-width: 865px;
+  height: 532px;
+  position: relative;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-img {
+  max-height: 460px;
+  width: 386px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card-rubrique {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.card-text {
+  height: auto;
+}
+
+.card-cta {
+  border-radius: 50px;
+  padding: 10px 16px;
+  max-width: fit-content;
+  border-style: none;
+  position: absolute;
+  bottom: 36px;
+  right: 38px;
+}

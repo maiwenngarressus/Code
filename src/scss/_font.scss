@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "Cidade";
+  src: url("../fonts/Cidade-Bold-Trial.otf") format("otf");
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Regular.otf") format("otf");
+  src: url("../fonts/Satoshi-Medium.otf") format("otf");
+  src: url("../fonts/Satoshi-Light.otf") format("otf");
+  src: url("../fonts/Satoshi-Bold.otf") format("otf");
+  src: url("../fonts/Satoshi-Black.otf") format("otf");
+}
+
+:root {
+  --font-family-title: "Cidade";
+  --font-family-text: "Satoshi";
+  --font-size-card-small-cta: 14px;
+  --font-size-card-cta: 20px;
+  --font-size-card-small-heading: 20px;
+  --font-size-card-small-rubrique: 16px;
+  --font-size-text: 20px;
+  --font-size-h2: 40px;
+  --font-size-h1: 100px;
+  --font-size-h3: 60px;
+  --font-size-text-mini: 18px;
+  --font-weight-text-normal: 400;
+  --font-weight-text-bold: 700;
+  --font-style-light: light;
+  --font-style-bold: Bold;
+  --font-sytle-medium: Medium;
+}
+
+h1 {
+  font-family: var(--font-family-title);
+  font-size: var(--font-size-h1);
+}
+
+h3 {
+  font-family: var(--font-family-title);
+  font-size: var(--font-size-h3);
+}
+
+h2 {
+  font-family: var(--font-family-title);
+  font-size: var(--font-size-h2);
+}
+
+h4 {
+  font-family: var(--font-family-title);
+  font-size: var(--font-size-card-small-heading);
+}
+
+p {
+  font-family: var(--font-family-text);
+}
+
+.card .card-small-cta {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-card-small-cta);
+}
+.card-cta {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-card-cta);
+}
+
+.card-small-rubrique {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-card-small-rubrique);
+}
+
+.article-subtitles {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-text-bold);
+  font-size: var(--font-size-text);
+}
+
+.article-paragraph {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text);
+}
+
+.légende {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-mini);
+  font-weight: var(--font-weight-text-normal);
+}

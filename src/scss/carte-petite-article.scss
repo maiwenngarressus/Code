@@ -1,0 +1,46 @@
+.card-small {
+  background-color: #cbdddd;
+  display: flex;
+  flex-direction: row;
+  padding: 14px;
+  gap: 14px;
+  max-width: 425px;
+  position: relative;
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card-small-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-small-img {
+  max-height: 460px;
+  max-width: 134px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.card-small-text {
+  height: auto;
+}
+
+.card-small-cta {
+  display: flex;
+  height: 34px;
+  padding: 8px 10px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  border-style: none;
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+}
