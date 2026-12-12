@@ -29,7 +29,7 @@ body {
   gap: 28px;
 }
 
-.article {
+.article-content {
   display: flex;
   flex-direction: row;
   gap: 28px;
@@ -78,4 +78,22 @@ body {
 .img-milieu,
 .img-portrait {
   padding-bottom: 46px;
+}
+
+.article-title-article {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.article-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.article {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
 }

@@ -1,0 +1,23 @@
+:root {
+  --color-text-rurbique: #5a5a5a;
+  --color-text: #1a1a1a;
+  --color-background: #fffcf7;
+}
+
+.article-rubrique,
+.card-small-rubrique,
+.card-rubrique {
+  color: var(--color-text-rurbique);
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  color: var(--color-text);
+}
+
+body {
+  color: var(--color-background);
+}

@@ -24,11 +24,14 @@
   --font-size-h1: 100px;
   --font-size-h3: 60px;
   --font-size-text-mini: 18px;
+  --font-size-text-rubrique: 32px;
   --font-weight-text-normal: 400;
+  --font-weight-text-medium: 500;
   --font-weight-text-bold: 700;
   --font-style-light: light;
   --font-style-bold: Bold;
   --font-sytle-medium: Medium;
+  --line-height: 160%;
 }
 
 h1 {
@@ -73,6 +76,7 @@ p {
   font-family: var(--font-family-text);
   font-weight: var(--font-weight-text-bold);
   font-size: var(--font-size-text);
+  line-height: var(--line-height);
 }
 
 .article-paragraph {
@@ -84,4 +88,10 @@ p {
   font-family: var(--font-family-text);
   font-size: var(--font-size-text-mini);
   font-weight: var(--font-weight-text-normal);
+}
+
+.article-rubrique {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text-rubrique);
+  font-weight: var(--font-weight-text-medium);
 }
