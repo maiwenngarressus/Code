@@ -1,0 +1,38 @@
+// Bouton "Lire la suite" (grand et petit) : un lien stylé en pilule
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-button);
+  color: var(--color-text);
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-cta);
+  font-weight: var(--font-weight-regular);
+  line-height: 1;
+  white-space: nowrap;
+
+  &--small {
+    padding: 0.5rem 0.625rem;
+    font-size: var(--font-size-cta-small);
+  }
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--color-text);
+    color: var(--color-button);
+  }
+}
+
+// Variante bleu-gris (sur fond crème), ex. "Lire la suite" de l'article de la semaine
+.button--surface {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+
+  &:hover,
+  &:focus-visible {
+    background-color: var(--color-text);
+    color: var(--color-surface);
+  }
+}

@@ -1,14 +1,10 @@
 <article class="card-small">
-  <img
-    class="card-small-img"
-    src="/src/img/the-twist.jpeg"
-    alt="Une image d'une maison qui fait un mouvement de rotation "
-  />
+  <img class="card-small-img" src="{{image}}" alt="{{alt}}" loading="lazy" />
   <div class="card-small-right">
-    <div class="small-title">
+    <div class="card-small-heading">
       <p class="card-small-rubrique">{{rubrique}}</p>
       <h4 class="card-small-title">{{title}}</h4>
     </div>
-    <button class="card-small-cta">Lire la suite</button>
+    <a class="button button--small card-small-cta" href="{{href}}">Lire la suite</a>
   </div>
 </article>

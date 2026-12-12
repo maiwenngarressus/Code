@@ -1,12 +1,12 @@
 {
-  "name": "eikon-parcel-starter",
+  "name": "trois-cent-60",
   "version": "1.0.0",
   "description": "Web projects starterkit for eikon students",
   "scripts": {
     "clean:output": "rimraf dist",
     "clean:cache": "rimraf .parcel-cache",
-    "dev": "npm run clean:cache && parcel src/index.html",
-    "build": "npm run clean:output && parcel build src/index.html --public-url '.' --no-cache"
+    "dev": "npm run clean:cache && parcel src/*.html",
+    "build": "npm run clean:output && parcel build src/*.html --public-url '.' --no-cache"
   },
   "repository": {
     "type": "git",

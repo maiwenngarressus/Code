@@ -1,97 +1,112 @@
+// Une déclaration @font-face PAR graisse (sinon seule la dernière `src` est utilisée)
 @font-face {
   font-family: "Cidade";
-  src: url("../fonts/Cidade-Bold-Trial.otf") format("otf");
+  src: url("../fonts/Cidade-Bold-Trial.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
 }
 
 @font-face {
   font-family: "Satoshi";
-  src: url("../fonts/Satoshi-Regular.otf") format("otf");
-  src: url("../fonts/Satoshi-Medium.otf") format("otf");
-  src: url("../fonts/Satoshi-Light.otf") format("otf");
-  src: url("../fonts/Satoshi-Bold.otf") format("otf");
-  src: url("../fonts/Satoshi-Black.otf") format("otf");
+  src: url("../fonts/Satoshi-Light.otf") format("opentype");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("../fonts/Satoshi-Black.otf") format("opentype");
+  font-weight: 900;
+  font-display: swap;
 }
 
 :root {
-  --font-family-title: "Cidade";
-  --font-family-text: "Satoshi";
-  --font-size-card-small-cta: 14px;
-  --font-size-card-cta: 20px;
-  --font-size-card-small-heading: 20px;
-  --font-size-card-small-rubrique: 16px;
-  --font-size-text: 20px;
-  --font-size-h2: 40px;
-  --font-size-h1: 100px;
-  --font-size-h3: 60px;
-  --font-size-text-mini: 18px;
-  --font-size-text-rubrique: 32px;
-  --font-weight-text-normal: 400;
-  --font-weight-text-medium: 500;
-  --font-weight-text-bold: 700;
-  --font-style-light: light;
-  --font-style-bold: Bold;
-  --font-sytle-medium: Medium;
-  --line-height: 160%;
+  --font-family-title: "Cidade", sans-serif;
+  --font-family-text: "Satoshi", sans-serif;
+
+  // Tailles (fluides : mobile -> desktop)
+  --font-size-h1: clamp(1.75rem, 6.6vw, 6.25rem); // 28px -> 100px
+  --font-size-h2: clamp(1.5rem, 2.65vw, 2.5rem); // 24px -> 40px
+  --font-size-h3: clamp(1.5rem, 4vw, 3.75rem); // titre grande carte
+  --font-size-h4: 1.25rem; // titre petite carte (20px partout)
+  --font-size-text: clamp(1rem, 1.32vw, 1.25rem); // 16px -> 20px
+  --font-size-caption: clamp(0.875rem, 1.2vw, 1.125rem); // 14px -> 18px
+  --font-size-rubrique-hero: clamp(1.125rem, 2.1vw, 2rem); // 18px -> 32px
+  --font-size-card-rubrique: clamp(0.875rem, 1.3vw, 1.25rem); // grande carte : 20px
+  --font-size-card-small-rubrique: 1rem; // petite carte : 16px
+  --font-size-cta: 1rem;
+  --font-size-cta-small: 0.875rem;
+
+  // Menu
+  --font-size-nav: clamp(1rem, 1.15vw, 1.125rem); // desktop : 16px -> 18px
+  --font-size-menu-mobile: 1.75rem; // mobile : 28px (police titre)
+
+  // Homepage
+  --font-size-quote: clamp(2.1875rem, 4.37vw, 4.125rem); // 35px -> 66px
+  --font-size-section-title: clamp(1.125rem, 2.65vw, 2.5rem); // 18px -> 40px
+  --font-size-rubrique-title: clamp(1.75rem, 3.3vw, 3.125rem); // 28px -> 50px
+  --font-size-video-title: clamp(1.25rem, 2.1vw, 2rem); // 20px -> 32px
+  --font-size-text-s: clamp(1rem, 1.19vw, 1.125rem); // 16px -> 18px
+  --font-size-hashtags: clamp(0.875rem, 1vw, 0.9375rem);
+
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  --line-height-text: 1.4;
+  --line-height-title: 1;
+}
+
+body {
+  font-family: var(--font-family-text);
+  font-weight: var(--font-weight-light);
+  font-size: var(--font-size-text);
+  line-height: var(--line-height-text);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-family-title);
+  font-weight: 700;
+  line-height: var(--line-height-title);
 }
 
 h1 {
-  font-family: var(--font-family-title);
   font-size: var(--font-size-h1);
 }
 
-h3 {
-  font-family: var(--font-family-title);
-  font-size: var(--font-size-h3);
-}
-
 h2 {
-  font-family: var(--font-family-title);
   font-size: var(--font-size-h2);
 }
 
+h3 {
+  font-size: var(--font-size-h3);
+}
+
 h4 {
-  font-family: var(--font-family-title);
-  font-size: var(--font-size-card-small-heading);
-}
-
-p {
-  font-family: var(--font-family-text);
-}
-
-.card .card-small-cta {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-card-small-cta);
-}
-.card-cta {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-card-cta);
-}
-
-.card-small-rubrique {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-card-small-rubrique);
-}
-
-.article-subtitles {
-  font-family: var(--font-family-text);
-  font-weight: var(--font-weight-text-bold);
-  font-size: var(--font-size-text);
-  line-height: var(--line-height);
-}
-
-.article-paragraph {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-text);
-}
-
-.légende {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-text-mini);
-  font-weight: var(--font-weight-text-normal);
-}
-
-.article-rubrique {
-  font-family: var(--font-family-text);
-  font-size: var(--font-size-text-rubrique);
-  font-weight: var(--font-weight-text-medium);
+  font-size: var(--font-size-h4);
 }

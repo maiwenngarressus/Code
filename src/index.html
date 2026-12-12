@@ -1,75 +1,48 @@
 <!doctype html>
-<html>
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <title>eikon parcel starter</title>
+    <title>trois-cent 60 – Culture du design et de l’architecture</title>
+    <meta
+      name="description"
+      content="Tous vos articles sur la culture du design et de l’architecture sur trois-cent 60."
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="scss/main.scss" />
   </head>
-  <body>
-    <main>
-      <div class="article">
-        <div class="article-hero">
+  <body class="home">
+    <div class="home-hero">
+      <include src="./components/header.html"></include>
+      <div class="container">
+        <h1 class="home-hero-quote">
+          “Tout vos articles sur la culture du design et de l’architecture”
+        </h1>
+      </div>
+    </div>
+
+    <main class="container home-sections">
+      <!-- article de la semaine -->
+      <section class="home-section">
+        <h2 class="section-title">Article de la semaine</h2>
+        <article class="featured">
           <img
-            class="article-img-article"
+            class="featured-img"
             src="./img/farnsworth-house.jpg"
-            alt="maison designée par Mies Van Der Rohe"
+            alt="La Edith Farnsworth House, maison de verre et d’acier au milieu des arbres"
           />
-          <div class="article-title-article">
-            <h1>edith farnsworth house</h1>
-            <p class="article-rubrique">Architecture</p>
+          <div class="featured-heading">
+            <h3 class="featured-title">Edith Farnsworth House</h3>
+            <p class="featured-rubrique">
+              <span class="featured-rubrique-prefix">Rubrique </span
+              >Architecture
+            </p>
           </div>
-        </div>
-        <div class="article-content">
-          <div class="image">
-            <div class="img-portrait">
-              <img
-                class="portrait"
-                src="./img/van-der-rohe.jpg"
-                alt="portrait de Ludwig Mies van der Rohe"
-              />
-              <p class="légende">Ludwig Van der Rohe 1954</p>
-            </div>
-            <div class="img-milieu">
-              <div class="img-lit">
-                <img
-                  src="./img/lit-interieur.jpeg"
-                  alt="intérieur de la maison avec un lit"
-                />
-                <p class="légende">
-                  Intérieur de la Edith Farnsworth House 1945 - 1951 Ludwig Mies
-                  van der Rohe
-                </p>
-              </div>
-              <div class="img-table">
-                <img
-                  class="table"
-                  src="./img/table-interieur.jpeg"
-                  alt="intérieur de la maison avec une table et des chaises"
-                />
-                <p class="légende">
-                  Intérieur de la Edith Farnsworth House 1945 - 1951 Ludwig Mies
-                  van der Rohe
-                </p>
-              </div>
-            </div>
-            <div class="img-chaise">
-              <img
-                src="./img/chaise-2.jpeg"
-                alt="intérieur de la maison avec deux chaises"
-              />
-              <p class="légende">
-                Intérieur de la Edith Farnsworth House 1945 - 1951 Ludwig Mies
-                van der Rohe
-              </p>
-            </div>
-          </div>
-          <div class="article-text">
-            <p class="article-subtitles">
+          <div class="featured-body">
+            <p class="featured-subtitle">
               La Edith Farnsworth House : une icône de l’architecture moderne au
               cœur de la nature
             </p>
-            <p class="article-paragraph">
+            <p class="featured-text">
               Construite entre 1949 et 1951 par l’architecte Ludwig Mies van der
               Rohe, la Edith Farnsworth House est une maison emblématique de
               l’architecture moderne située à Plano, dans l’Illinois, aux
@@ -77,82 +50,115 @@
               une vision radicale de l’habitat, où simplicité, transparence et
               harmonie avec l’environnement sont au cœur du projet. Découvrez
               l’histoire de cette demeure exceptionnelle et les principes
-              architecturaux qui ont marqué son époque. La Edith Farnsworth
-              House, conçue par l’architecte allemand Ludwig Mies van der Rohe,
-              a été construite entre 1949 et 1951 pour le compte de la
-              doctoresse Edith Farnsworth. Située au bord de la rivière Fox,
-              cette habitation se distingue par son architecture minimaliste et
-              sa structure composée principalement d’acier et de verre. Son
-              objectif : créer un espace de vie ouvert sur la nature, en
-              effaçant autant que possible les limites entre intérieur et
-              extérieur.
-            </p>
-            <p class="article-subtitles">Une architecture minimaliste</p>
-            <p class="article-paragraph">
-              La maison repose sur une structure légère en acier blanc, composée
-              de huit poteaux qui soutiennent deux grandes plateformes
-              horizontales. L'ensemble forme un volume rectangulaire entièrement
-              vitré, surélevé au-dessus du sol. À l'intérieur, les espaces sont
-              organisés autour d'un noyau central en bois qui regroupe les
-              éléments fonctionnels, comme la cuisine et la salle de bain. Cette
-              organisation permet de conserver un espace intérieur presque
-              entièrement ouvert, sans cloisons traditionnelles. Mies van der
-              Rohe applique ici l'un de ses principes fondamentaux : « Less is
-              more », autrement dit, moins, c'est plus.
-            </p>
-            <p class="article-subtitles">Une maison ouverte sur la nature</p>
-            <p class="article-paragraph">
-              L'une des particularités de la Farnsworth House est son enveloppe
-              entièrement transparente. Les grandes baies vitrées offrent une
-              vue panoramique sur les arbres, la rivière et les paysages
-              environnants. La nature devient ainsi un élément essentiel de
-              l'architecture, évoluant visuellement au fil des saisons.
-              Cependant, cette transparence présente également des difficultés.
-              L'absence d'isolation visuelle et la forte exposition au soleil
-              rendent la maison difficile à chauffer et à rafraîchir. De plus,
-              sa proximité avec la rivière l'expose régulièrement aux risques
-              d'inondation, malgré sa construction surélevée.
-            </p>
-
-            <p class="article-subtitles">Et aujourd’hui ?</p>
-            <p class="article-paragraph">
-              Aujourd'hui, la Edith Farnsworth House est considérée comme un
-              chef-d'œuvre de l'architecture moderne et un monument historique
-              national américain. Après avoir changé plusieurs fois de
-              propriétaires, elle a été acquise par le National Trust for
-              Historic Preservation en 2003 afin d'assurer sa conservation et de
-              permettre au public de la découvrir. Elle est désormais ouverte
-              aux visiteurs et continue d'inspirer les architectes du monde
-              entier. Plus de 70 ans après sa construction, elle reste un
-              exemple marquant d'une architecture qui cherche à réduire
-              l'essentiel pour laisser toute sa place à l'environnement.
+              architecturaux qui ont marqué son époque.
             </p>
           </div>
-        </div>
-      </div>
+          <a class="button button--surface featured-cta" href="./article.html"
+            >Lire la suite</a
+          >
+        </article>
+      </section>
 
-      <h2>En découvrir d’avantages</h2>
-      <div class="card-article">
-        <include
-          src="./components/carte-article.html"
-          locals='{"title": "Villa Savoy", "rubrique": "Architecture", "text":"Cette villa incarne les cinq points de larchitecture moderne et transforme complètement la manière de concevoir lhabitat au XXe siècle."}'
-        ></include>
-        <div class="article-card-small">
+      <!-- même rubrique ou artiste -->
+      <section class="home-section">
+        <h2 class="section-title">De la même rubrique ou artiste</h2>
+        <div class="cards-row">
           <include
             src="./components/carte-petite-article.html"
-            locals='{"title": "The Twist", "rubrique": "Architecture"}'
+            locals='{"image": "./img/eames-house.jpeg", "alt": "The Eames House", "href": "./article.html", "rubrique": "Architecture", "title": "The Eames House"}'
           ></include>
           <include
             src="./components/carte-petite-article.html"
-            locals='{"title": "Glass House", "rubrique": "Architecture"}'
+            locals='{"image": "./img/pavillon.jpeg", "alt": "Le Pavillon", "href": "./article.html", "rubrique": "Architecture", "title": "Le Pavillon"}'
           ></include>
           <include
             src="./components/carte-petite-article.html"
-            locals='{"title": "Maison de verre", "rubrique": "Architecture"}'
+            locals='{"image": "./img/chaise-article.jpeg", "alt": "La Barcelona Chair", "href": "./article.html", "rubrique": "Design d’objet", "title": "Barcelona Chair"}'
           ></include>
         </div>
-      </div>
+      </section>
+
+      <!-- rubriques -->
+      <section class="home-section">
+        <div class="section-heading">
+          <h2 class="section-title">Rubriques</h2>
+          <p class="section-subtitle">
+            Retrouvez facilement ce qui vous intéresse grâce à nos rubriques.
+          </p>
+        </div>
+        <div class="rubriques">
+          <include
+            src="./components/carte-rubrique.html"
+            locals='{"title": "Design d’objet", "image": "./img/chaise-rubrique.jpeg", "alt": "Fauteuils Barcelona devant une grande baie vitrée", "href": "#", "text": "Le design d’objet ne se limite pas à créer des objets esthétiques : il cherche à associer fonctionnalité, innovation et créativité pour améliorer notre quotidien. À travers les formes, les matériaux et les usages, chaque création raconte une histoire et reflète une vision de son époque.", "tags": "#design #architecture #mobilier #objet"}'
+          ></include>
+          <include
+            src="./components/carte-rubrique.html"
+            locals='{"title": "Architecture d’intérieur", "image": "./img/interieur-rubrique.jpeg", "alt": "Intérieur épuré avec une grande baie vitrée", "href": "#", "text": "L’architecture d’intérieur consiste à concevoir et transformer des espaces afin de les rendre à la fois fonctionnels, harmonieux et agréables à vivre. Elle joue avec les volumes, la lumière, les matériaux, les couleurs et le mobilier pour créer des lieux adaptés aux besoins et aux usages de chacun. Au-delà de l’esthétique, elle cherche à donner une identité aux espaces et à créer une véritable expérience à travers les lieux que nous habitons.", "tags": "#architecture #interieur #arrangement #espace"}'
+          ></include>
+        </div>
+      </section>
+
+      <!-- articles -->
+      <section class="home-section" id="articles">
+        <div class="section-heading">
+          <h2 class="section-title">Articles</h2>
+          <p class="section-subtitle">
+            Tout vos articles sur la culture du design et de l’architecture sur
+            trois-cent 60.
+          </p>
+        </div>
+        <div class="more-articles-grid">
+          <include
+            src="./components/carte-article.html"
+            locals='{"image": "./img/chaise-article.jpeg", "alt": "La Barcelona Chair devant une baie vitrée", "href": "./article.html", "rubrique": "Design d’objet", "title": "Barcelona Chair", "text": "Créée par Ludwig Mies van der Rohe, la Barcelona Chair est devenue une véritable icône du design moderne. Entre élégance, minimalisme et matériaux nobles, découvrez l’histoire d’un fauteuil qui a traversé les époques sans perdre de son prestige."}'
+          ></include>
+          <div class="more-articles-small">
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/farnsworth-house.jpg", "alt": "La Edith Farnsworth House", "href": "./article.html", "rubrique": "Architecture", "title": "Edith Farnsworth House"}'
+            ></include>
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/lampe-arco.jpg", "alt": "La lampe Arco", "href": "#", "rubrique": "Design d’objet", "title": "Lampe Arco"}'
+            ></include>
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/eames-house-interieur.jpeg", "alt": "L’intérieur de la Eames House", "href": "#", "rubrique": "Architecture d’intérieur", "title": "Eames House"}'
+            ></include>
+          </div>
+        </div>
+      </section>
+
+      <!-- vidéos -->
+      <section class="home-section">
+        <div class="section-heading">
+          <h2 class="section-title">Dernières vidéos publiées</h2>
+          <p class="section-subtitle">
+            Des vidéos exclusive sur le monde du design et de l’architecture.
+          </p>
+        </div>
+        <div class="videos">
+          <include
+            src="./components/carte-video.html"
+            locals='{"image": "./img/farnsworth-house.jpg", "alt": "Vidéo sur la Farnsworth House", "href": "#", "title": "Farnsworth House", "rubrique": "Architecture"}'
+          ></include>
+          <include
+            src="./components/carte-video.html"
+            locals='{"image": "./img/chaise-longue.jpeg", "alt": "Vidéo sur la Chaise longue", "href": "#", "title": "Chaise longue", "rubrique": "Design d’objet"}'
+          ></include>
+          <include
+            src="./components/carte-video.html"
+            locals='{"image": "./img/eames-house-interieur.jpeg", "alt": "Vidéo sur la Eames House", "href": "#", "title": "The Eames House", "rubrique": "Architecture d’intérieur"}'
+          ></include>
+          <include
+            src="./components/carte-video.html"
+            locals='{"image": "./img/pavillon.jpeg", "alt": "Vidéo sur le Pavillon", "href": "#", "title": "Le Pavillon", "rubrique": "Architecture"}'
+          ></include>
+        </div>
+      </section>
     </main>
+
+    <include src="./components/footer.html"></include>
 
     <script src="js/main.js" type="module"></script>
   </body>

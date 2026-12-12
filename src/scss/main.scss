@@ -1,8 +1,13 @@
-@import "font";
-@import "base";
-@import "layout";
-@import "modules/example";
-@import "carte-article";
-@import "carte-petite-article";
-@import "page-article";
-@import "color";
+// @use remplace @import (déprécié dans Sass). L'ordre = l'ordre de compilation.
+@use "color";
+@use "font";
+@use "layout";
+@use "base";
+@use "button";
+@use "header";
+@use "footer";
+@use "carte-article";
+@use "carte-petite-article";
+@use "carte-video";
+@use "page-article";
+@use "page-home";

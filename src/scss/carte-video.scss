@@ -1,0 +1,36 @@
+.video-card-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.video-card-media {
+  position: relative;
+  margin-bottom: 0.75rem;
+}
+
+.video-card-img {
+  width: 100%;
+  aspect-ratio: 307 / 471;
+  object-fit: cover;
+  object-position: center;
+}
+
+// Bouton lecture centré, taille relative à la vignette
+.video-card-play {
+  position: absolute;
+  inset: 0;
+  width: 38%;
+  height: auto;
+  margin: auto;
+  color: var(--color-white);
+}
+
+.video-card-title {
+  font-size: var(--font-size-video-title);
+}
+
+.video-card-rubrique {
+  font-size: var(--font-size-text);
+  line-height: 1.3;
+}

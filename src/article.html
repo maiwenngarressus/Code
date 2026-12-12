@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Edith Farnsworth House – trois-cent 60</title>
+    <meta
+      name="description"
+      content="Découvrez l’histoire de la Edith Farnsworth House, icône de l’architecture moderne signée Ludwig Mies van der Rohe."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="scss/main.scss" />
+  </head>
+  <body>
+    <include src="./components/header.html"></include>
+
+    <main class="container">
+      <nav class="article-nav" aria-label="Fil d’Ariane">
+        <a
+          class="back-button"
+          href="./index.html"
+          aria-label="Retour à l’accueil"
+        >
+          <img src="svg/arrow.svg" alt="flèche retour" />
+        </a>
+        <p class="breadcrumb">
+          <a href="./index.html">Homepage</a> &lt;
+          <span aria-current="page">Edith Farnsworth House</span>
+        </p>
+      </nav>
+
+      <article class="article">
+        <header class="article-hero">
+          <img
+            class="article-hero-img"
+            src="./img/farnsworth-house.jpg"
+            alt="La Edith Farnsworth House, maison de verre et d’acier au milieu des arbres"
+          />
+          <div class="article-title">
+            <h1>Edith Farnsworth House</h1>
+            <p class="article-rubrique">
+              <span class="article-rubrique-prefix">Rubrique </span>Architecture
+            </p>
+          </div>
+        </header>
+
+        <div class="article-content">
+          <div class="article-text">
+            <section class="article-section article-section--intro">
+              <h2 class="article-subtitle">
+                La Edith Farnsworth House : une icône de l’architecture moderne
+                au cœur de la nature
+              </h2>
+              <p class="article-paragraph">
+                Construite entre 1949 et 1951 par l’architecte Ludwig Mies van
+                der Rohe, la Edith Farnsworth House est une maison emblématique
+                de l’architecture moderne située à Plano, dans l’Illinois, aux
+                États-Unis. Entièrement vitrée et entourée de nature, elle
+                incarne une vision radicale de l’habitat, où simplicité,
+                transparence et harmonie avec l’environnement sont au cœur du
+                projet. Découvrez l’histoire de cette demeure exceptionnelle et
+                les principes architecturaux qui ont marqué son époque.
+              </p>
+              <p class="article-paragraph">
+                La Edith Farnsworth House, conçue par l’architecte allemand
+                Ludwig Mies van der Rohe, a été construite entre 1949 et 1951
+                pour le compte de la doctoresse Edith Farnsworth. Située au bord
+                de la rivière Fox, cette habitation se distingue par son
+                architecture minimaliste et sa structure composée principalement
+                d’acier et de verre. Son objectif : créer un espace de vie
+                ouvert sur la nature, en effaçant autant que possible les
+                limites entre intérieur et extérieur.
+              </p>
+            </section>
+
+            <section class="article-section article-section--minimaliste">
+              <h2 class="article-subtitle">Une architecture minimaliste</h2>
+              <p class="article-paragraph">
+                La maison repose sur une structure légère en acier blanc,
+                composée de huit poteaux qui soutiennent deux grandes
+                plateformes horizontales. L’ensemble forme un volume
+                rectangulaire entièrement vitré, surélevé au-dessus du sol. À
+                l’intérieur, les espaces sont organisés autour d’un noyau
+                central en bois qui regroupe les éléments fonctionnels, comme la
+                cuisine et la salle de bain.
+              </p>
+              <p class="article-paragraph">
+                Cette organisation permet de conserver un espace intérieur
+                presque entièrement ouvert, sans cloisons traditionnelles. Mies
+                van der Rohe applique ici l’un de ses principes fondamentaux : «
+                Less is more », autrement dit, moins, c’est plus.
+              </p>
+            </section>
+
+            <section class="article-section article-section--nature">
+              <h2 class="article-subtitle">Une maison ouverte sur la nature</h2>
+              <p class="article-paragraph">
+                L’une des particularités de la Farnsworth House est son
+                enveloppe entièrement transparente. Les grandes baies vitrées
+                offrent une vue panoramique sur les arbres, la rivière et les
+                paysages environnants. La nature devient ainsi un élément
+                essentiel de l’architecture, évoluant visuellement au fil des
+                saisons.
+              </p>
+              <p class="article-paragraph">
+                Cependant, cette transparence présente également des
+                difficultés. L’absence d’isolation visuelle et la forte
+                exposition au soleil rendent la maison difficile à chauffer et à
+                rafraîchir. De plus, sa proximité avec la rivière l’expose
+                régulièrement aux risques d’inondation, malgré sa construction
+                surélevée.
+              </p>
+            </section>
+
+            <section class="article-section article-section--aujourdhui">
+              <h2 class="article-subtitle">Et aujourd’hui ?</h2>
+              <p class="article-paragraph">
+                Aujourd’hui, la Edith Farnsworth House est considérée comme un
+                chef-d’œuvre de l’architecture moderne et un monument historique
+                national américain. Après avoir changé plusieurs fois de
+                propriétaires, elle a été acquise par le National Trust for
+                Historic Preservation en 2003 afin d’assurer sa conservation et
+                de permettre au public de la découvrir.
+              </p>
+              <p class="article-paragraph">
+                Elle est désormais ouverte aux visiteurs et continue d’inspirer
+                les architectes du monde entier. Plus de 70 ans après sa
+                construction, elle reste un exemple marquant d’une architecture
+                qui cherche à réduire l’essentiel pour laisser toute sa place à
+                l’environnement.
+              </p>
+            </section>
+          </div>
+
+          <div class="article-media">
+            <include
+              src="./components/figure.html"
+              locals='{"modifier": "figure--portrait", "image": "./img/van-der-rohe.jpg", "alt": "Portrait de Ludwig Mies van der Rohe derrière une maquette de la Farnsworth House", "caption": "Ludwig Van der Rohe<br>1954"}'
+            ></include>
+
+            <div class="article-media-pair">
+              <include
+                src="./components/figure.html"
+                locals='{"modifier": "figure--lit", "image": "./img/lit-interieur.jpeg", "alt": "Intérieur de la maison avec un lit", "caption": "Intérieur de la Edith Farnsworth House<br>1945 - 1951<br>Ludwig Mies van der Rohe"}'
+              ></include>
+              <include
+                src="./components/figure.html"
+                locals='{"modifier": "figure--table", "image": "./img/table-interieur.jpeg", "alt": "Intérieur de la maison avec une table et des chaises", "caption": "Intérieur de la Edith Farnsworth House<br>1945 - 1951<br>Ludwig Mies van der Rohe"}'
+              ></include>
+            </div>
+
+            <include
+              src="./components/figure.html"
+              locals='{"modifier": "figure--chaise", "image": "./img/chaise-2.jpeg", "alt": "Intérieur de la maison avec deux fauteuils face à la baie vitrée", "caption": "Intérieur de la Edith Farnsworth House<br>1945 - 1951<br>Ludwig Mies van der Rohe"}'
+            ></include>
+          </div>
+        </div>
+
+        <p class="article-signature">
+          Lucas Moreau<br />
+          <time datetime="2026-12">décembre 2026</time><br />
+          #architecture #design #modernisme #MiesVanDerRohe #FarnsworthHouse
+        </p>
+      </article>
+
+      <section class="more-articles">
+        <h2 class="more-articles-title">En découvrir davantage</h2>
+        <div class="more-articles-grid">
+          <include
+            src="./components/carte-article.html"
+            locals='{"image": "./img/villa-savoy.jpeg", "alt": "La Villa Savoye, bâtiment blanc sur pilotis", "href": "#", "rubrique": "Architecture", "title": "Villa Savoy", "text": "Cette villa incarne les cinq points de l’architecture moderne et transforme complètement la manière de concevoir l’habitat au XXe siècle."}'
+          ></include>
+          <div class="more-articles-small">
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/the-twist.jpeg", "alt": "The Twist, bâtiment qui pivote au-dessus d’une rivière", "href": "#", "rubrique": "Architecture", "title": "The Twist"}'
+            ></include>
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/glass-house.jpeg", "alt": "La Glass House", "href": "#", "rubrique": "Architecture", "title": "Glass House"}'
+            ></include>
+            <include
+              src="./components/carte-petite-article.html"
+              locals='{"image": "./img/maison-de-verre.jpeg", "alt": "La Maison de verre", "href": "#", "rubrique": "Architecture", "title": "Maison de verre"}'
+            ></include>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <include src="./components/footer.html"></include>
+
+    <script src="js/main.js" type="module"></script>
+  </body>
+</html>

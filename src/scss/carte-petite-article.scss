@@ -1,45 +1,41 @@
 .card-small {
-  background-color: #cbdddd;
-  display: flex;
-  flex-direction: row;
-  padding: 14px;
-  gap: 14px;
-  max-width: 425px;
-  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 132fr) minmax(0, 251fr);
+  gap: var(--space-s);
+  padding: var(--space-s);
+  background-color: var(--color-surface);
 }
 
-.text {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 20px;
+.card-small-img {
+  width: 100%;
+  aspect-ratio: 132 / 128;
+  object-fit: cover;
+  object-position: center;
 }
 
 .card-small-right {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: var(--space-xs);
 }
 
-.card-small-img {
-  max-height: 128px;
-  object-fit: cover;
-  object-position: center;
+.card-small-heading {
+  display: flex;
+  flex-direction: column;
 }
 
-.card-small-text {
-  height: auto;
+.card-small-rubrique {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-card-small-rubrique);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.2;
+}
+
+.card-small-title {
+  font-size: var(--font-size-h4);
 }
 
 .card-small-cta {
-  display: flex;
-  height: 34px;
-  padding: 8px 10px;
-  justify-content: center;
-  align-items: center;
-  border-radius: 50px;
-  border-style: none;
-  position: absolute;
-  bottom: 14px;
-  right: 14px;
+  align-self: flex-end;
 }

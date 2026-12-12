@@ -1,0 +1,161 @@
+.site-header {
+  --logo-width: clamp(6rem, 13vw, 12.25rem); // ~98px mobile -> 196px desktop
+  --burger-size: clamp(1.5rem, 2vw, 1.875rem);
+  --nav-gap: clamp(1.25rem, 2.4vw, 2.5rem);
+  --menu-transition: 0.2s ease;
+
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: clamp(1.5rem, 3.7vw, 3.5rem);
+}
+
+.site-header-logo {
+  display: block;
+  width: var(--logo-width);
+}
+
+.logo {
+  width: 100%;
+  height: auto;
+}
+
+// ---------- Burger (mobile / tablette) ----------
+.site-header-burger {
+  width: var(--burger-size);
+  height: var(--burger-size);
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--color-text);
+  cursor: pointer;
+
+  rect {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition:
+      transform var(--menu-transition),
+      opacity var(--menu-transition);
+  }
+
+  // Ouvert : le burger devient une croix
+  &[aria-expanded="true"] {
+    rect:nth-child(1) {
+      transform: translateY(6.2px) rotate(45deg);
+    }
+    rect:nth-child(2) {
+      opacity: 0;
+    }
+    rect:nth-child(3) {
+      transform: translateY(-6.2px) rotate(-45deg);
+    }
+  }
+}
+
+// ---------- Menu : panneau dépliable (mobile / tablette) ----------
+.site-nav {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  margin-top: var(--space-s);
+  padding: var(--space-xs) var(--page-margin) var(--space-m);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-line);
+  opacity: 0;
+  visibility: hidden; // fermé : liens non atteignables au clavier
+  transform: translateY(-0.5rem);
+  transition:
+    opacity var(--menu-transition),
+    transform var(--menu-transition),
+    visibility 0s linear 0.2s;
+}
+
+.site-header.is-menu-open .site-nav {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition-delay: 0s;
+}
+
+.site-nav-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.site-nav-item + .site-nav-item {
+  border-top: 1px solid var(--color-line);
+}
+
+// Couleur de base : gris. Survol / focus / page courante : noir (couleur du texte du site)
+.site-nav-link {
+  display: block;
+  padding: 0.875rem 0;
+  color: var(--color-text-muted);
+  font-family: var(--font-family-title);
+  font-size: var(--font-size-menu-mobile);
+  font-weight: 700;
+  line-height: 1.1;
+  transition: color var(--menu-transition);
+
+  &:hover,
+  &:focus-visible,
+  &[aria-current="page"] {
+    color: var(--color-text);
+  }
+}
+
+// ---------- Menu horizontal aligné au logo (desktop) ----------
+@media (min-width: 1024px) {
+  .site-header-burger {
+    display: none;
+  }
+
+  .site-nav {
+    position: static;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+  }
+
+  .site-nav-list {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--nav-gap);
+  }
+
+  .site-nav-item + .site-nav-item {
+    border-top: none;
+  }
+
+  .site-nav-link {
+    padding: 0.5rem 0;
+    font-family: var(--font-family-text);
+    font-size: var(--font-size-nav);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.2;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.4em;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-nav,
+  .site-nav-link,
+  .site-header-burger rect {
+    transition: none;
+  }
+}

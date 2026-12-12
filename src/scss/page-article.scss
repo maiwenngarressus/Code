@@ -1,99 +1,245 @@
-body {
-  margin: 100px;
-}
+// ---------- Navigation (retour + fil d'Ariane) ----------
+.article-nav {
+  --back-button-width: clamp(3rem, 4.7vw, 4.4rem);
+  --back-button-height: clamp(1.75rem, 2.6vw, 2.5rem);
 
-.article-card-small {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  width: 425px;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  margin-block: clamp(1.5rem, 2.8vw, 2.5rem) clamp(0.75rem, 1.3vw, 1.25rem);
 }
 
-.card-article {
+.back-button {
   display: flex;
-  flex-direction: row;
-  gap: 27px;
+  align-items: center;
+  justify-content: center;
+  width: var(--back-button-width);
+  height: var(--back-button-height);
+  border-radius: var(--radius-pill);
+  background-color: var(--color-surface);
+
+  svg {
+    height: 60%;
+    aspect-ratio: 1;
+  }
 }
 
-.article-img-article {
-  width: fit-content;
-  width: 1313px;
-  height: 536px;
-  object-fit: cover;
-  object-position: center;
+.breadcrumb {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-regular);
 }
 
-.img-milieu {
-  display: flex;
-  flex-direction: row;
-  gap: 28px;
-}
+// ---------- Article ----------
+.article {
+  --space-media: 2.875rem; // espace sous chaque bloc d'images (46px)
 
-.article-content {
-  display: flex;
-  flex-direction: row;
-  gap: 28px;
-}
-
-.img-portrait {
   display: flex;
   flex-direction: column;
-  max-width: 520px;
-}
-
-.portrait {
-  height: 398;
-  object-fit: cover;
-  object-position: center;
-}
-
-.img-lit {
-  display: flex;
-  flex-direction: column;
-  max-width: 306;
-}
-
-.img-table {
-  display: flex;
-  flex-direction: column;
-  max-width: 195;
-  height: 406px;
-  object-fit: cover;
-  object-position: center;
-}
-
-.table {
-  height: 406px;
-  object-fit: cover;
-  object-position: center;
-}
-
-.img-chaise {
-  display: flex;
-  flex-direction: column;
-  max-width: 530px;
-}
-
-.img-chaise,
-.img-milieu,
-.img-portrait {
-  padding-bottom: 46px;
-}
-
-.article-title-article {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
+  gap: var(--space-section);
 }
 
 .article-hero {
   display: flex;
   flex-direction: column;
-  gap: 38px;
+  gap: clamp(1.5rem, 3vw, 2.875rem);
 }
 
-.article {
+.article-hero-img {
+  width: 100%;
+  aspect-ratio: var(--ratio-hero);
+  object-fit: cover;
+  object-position: center;
+}
+
+.article-title {
   display: flex;
   flex-direction: column;
-  gap: 100px;
+  gap: var(--space-xs);
+}
+
+.article-rubrique {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-rubrique-hero);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.2;
+}
+
+// "Rubrique" n'apparaît que sur desktop (maquette mobile : "Architecture" seul)
+.article-rubrique-prefix {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .article-rubrique-prefix {
+    display: inline;
+  }
+}
+
+// ---------- Contenu : texte + images ----------
+// Mobile : une seule colonne, texte et images s'alternent (via `order`)
+.article-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.article-text,
+.article-media {
+  display: contents;
+}
+
+.article-section--intro {
+  order: 1;
+}
+.figure--portrait {
+  order: 2;
+}
+.article-section--minimaliste {
+  order: 3;
+}
+.article-section--nature {
+  order: 4;
+}
+.article-section--aujourdhui {
+  order: 5;
+}
+.article-media-pair {
+  order: 6;
+}
+.figure--chaise {
+  order: 7;
+}
+
+.article-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.article-subtitle {
+  font-family: var(--font-family-text);
+  font-size: var(--font-size-text);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-text);
+}
+
+.article-paragraph {
+  font-size: var(--font-size-text);
+}
+
+// Desktop : 2 colonnes (images à gauche, texte à droite)
+@media (min-width: 768px) {
+  .article-content {
+    display: grid;
+    grid-template-columns: minmax(0, 530fr) minmax(0, 755fr);
+    align-items: start;
+    column-gap: var(--space-m);
+  }
+
+  .article-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .article-media {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-media);
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
+
+// ---------- Images + légendes ----------
+// Aucune largeur fixe : l'image prend 100% de sa colonne, la hauteur vient du ratio.
+.figure {
+  --figure-ratio: 4 / 3;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.figure-img {
+  width: 100%;
+  aspect-ratio: var(--figure-ratio);
+  object-fit: cover;
+  object-position: center;
+}
+
+.figure-caption {
+  font-size: var(--font-size-caption);
+  font-weight: var(--font-weight-light);
+  line-height: 1.4;
+}
+
+.figure--portrait {
+  --figure-ratio: 530 / 398;
+}
+.figure--lit {
+  --figure-ratio: 307 / 258;
+}
+.figure--table {
+  --figure-ratio: 195 / 406;
+}
+.figure--chaise {
+  --figure-ratio: 530 / 597;
+}
+
+.article-media-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 436fr) minmax(0, 202fr); // mobile
+  align-items: start;
+  column-gap: var(--space-s);
+}
+
+@media (min-width: 768px) {
+  .article-media-pair {
+    grid-template-columns: minmax(0, 307fr) minmax(0, 195fr); // desktop
+    column-gap: var(--space-m);
+  }
+}
+
+// ---------- Signature ----------
+.article-signature {
+  font-size: var(--font-size-caption);
+  line-height: 1.4;
+  text-align: right;
+}
+
+// ---------- En découvrir davantage ----------
+.more-articles {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.25rem, 2.6vw, 2.5rem);
+  margin-top: var(--space-section);
+}
+
+.more-articles-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; // mobile : 4 cartes empilées
+}
+
+.more-articles-small {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .more-articles-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 865fr) minmax(0, 425fr);
+    gap: 1.6875rem; // 27px
+  }
+
+  .more-articles-small {
+    gap: 0;
+  }
 }
